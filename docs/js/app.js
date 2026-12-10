@@ -1002,7 +1002,7 @@ function wireHeaderActions() {
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     const stamp = new Date().toISOString().slice(0, 10);
-    a.href = url; a.download = `sprinkler-simulator-yard-grid-${stamp}.csv`;
+    a.href = url; a.download = `yardpulse-yard-grid-${stamp}.csv`;
     document.body.appendChild(a); a.click(); document.body.removeChild(a);
     URL.revokeObjectURL(url);
   });

@@ -22,7 +22,7 @@ header{
   color:#fff; padding:18px 24px; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px;
 }
 header .brand{display:flex; align-items:center; gap:10px;}
-header .brand .logo{font-size:26px;}
+header .brand .logo{width:40px; height:40px; padding:3px; background:#fff; border-radius:9px; flex:none;}
 header h1{font-size:19px; margin:0; font-weight:650; letter-spacing:.2px;}
 header .sub{font-size:12.5px; color:#cfe7d9; margin-top:2px;}
 .header-actions{display:flex; gap:8px; flex-wrap:wrap; align-items:center;}

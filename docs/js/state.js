@@ -310,7 +310,7 @@ export function exportJSON() {
   const url = URL.createObjectURL(blob);
   const a = document.createElement("a");
   const stamp = new Date().toISOString().slice(0, 10);
-  a.href = url; a.download = `sprinkler-simulator-${stamp}.json`;
+  a.href = url; a.download = `yardpulse-${stamp}.json`;
   document.body.appendChild(a); a.click(); document.body.removeChild(a);
   URL.revokeObjectURL(url);
 }
@@ -321,12 +321,12 @@ export function importJSONFile(file, onDone) {
     try {
       const parsed = JSON.parse(e.target.result);
       const v2 = coerceToV2(parsed);
-      if (!v2) throw new Error("Not a recognizable Sprinkler Simulator project (v1 or v2).");
+      if (!v2) throw new Error("Not a recognizable YardPulse project (v1 or v2).");
       setState(v2);
       saveState(true);
       if (onDone) onDone();
     } catch (err) {
-      alert("Couldn't read that file as a Sprinkler Simulator project: " + err.message);
+      alert("Couldn't read that file as a YardPulse project: " + err.message);
     }
   };
   reader.readAsText(file);

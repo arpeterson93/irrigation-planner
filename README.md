@@ -1,4 +1,4 @@
-# Sprinkler Simulator
+# YardPulse
 
 A small, free, self-hosted tool for mapping a yard's sprinkler heads, modeling
 water coverage per square foot, and turning a live NWS forecast into a day-by-day
